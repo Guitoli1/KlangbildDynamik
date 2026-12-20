@@ -1,6 +1,6 @@
 cmake_minimum_required(VERSION 3.22)
 
-project(KlangbildDynamik VERSION 1.0.0)
+project(KlangbildDynamik VERSION 1.1.0)
 
 set(CMAKE_CXX_STANDARD 17)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
@@ -30,6 +30,7 @@ juce_add_plugin(KlangbildDynamik
     PLUGIN_CODE Kbdy
     FORMATS ${KB_FORMATS}
     PRODUCT_NAME "Klangbild Dynamik"
+    PLUGIN_NAME "KB Dynamik"
     IS_SYNTH FALSE
     NEEDS_MIDI_INPUT FALSE
     NEEDS_MIDI_OUTPUT FALSE
